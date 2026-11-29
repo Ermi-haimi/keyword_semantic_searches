@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "title": "Python Lists",
+    "content": "Python lists are ordered and mutable collections that allow developers to store multiple elements in one variable. Elements can be accessed using indexes."
+  },
+  {
+    "id": 2,
+    "title": "Python Dictionaries",
+    "content": "Python dictionaries store information as key-value pairs. They allow values to be retrieved efficiently using their associated keys."
+  },
+  {
+    "id": 3,
+    "title": "List Comprehension",
+    "content": "List comprehension is a concise way to create lists using expressions and optional conditions. It can replace simple loops that construct lists."
+  },
+  {
+    "id": 4,
+    "title": "Python Decorators",
+    "content": "Decorators modify or extend the behavior of functions without directly changing their original implementation. They commonly use wrapper functions."
+  },
+  {
+    "id": 5,
+    "title": "Python Generators",
+    "content": "Generators produce values lazily using yield. They allow programs to process sequences without storing every element in memory at once."
+  },
+  {
+    "id": 6,
+    "title": "Python Iterators",
+    "content": "Iterators provide a mechanism for accessing elements one at a time. Python iterators implement the __iter__ and __next__ methods."
+  },
+  {
+    "id": 7,
+    "title": "Python Exception Handling",
+    "content": "Exception handling allows programs to respond to runtime errors using try, except, else, and finally blocks instead of terminating unexpectedly."
+  },
+  {
+    "id": 8,
+    "title": "Python Performance Optimization",
+    "content": "Python performance can be improved by profiling programs, identifying bottlenecks, reducing unnecessary computation, and choosing efficient algorithms."
+  },
+  {
+    "id": 9,
+    "title": "SQL Joins",
+    "content": "SQL joins combine rows from multiple relational database tables using related columns. INNER JOIN, LEFT JOIN, RIGHT JOIN, and other join types support different retrieval needs."
+  },
+  {
+    "id": 10,
+    "title": "Database Indexing",
+    "content": "Database indexes improve the speed of data retrieval by maintaining structures that help locate rows without scanning an entire table."
+  },
+  {
+    "id": 11,
+    "title": "Database Transactions",
+    "content": "Database transactions group multiple operations into a logical unit of work. ACID properties help ensure atomicity, consistency, isolation, and durability."
+  },
+  {
+    "id": 12,
+    "title": "Database Normalization",
+    "content": "Database normalization organizes relational data into tables to reduce duplication and improve consistency. It uses relationships and constraints to manage data."
+  },
+  {
+    "id": 13,
+    "title": "REST APIs",
+    "content": "REST APIs expose application resources through HTTP-based interfaces. Clients communicate with servers using resource URLs and HTTP requests."
+  },
+  {
+    "id": 14,
+    "title": "HTTP Methods",
+    "content": "HTTP methods define operations clients can perform on resources. GET retrieves data, POST creates resources, PUT replaces data, PATCH modifies data, and DELETE removes resources."
+  },
+  {
+    "id": 15,
+    "title": "Authentication",
+    "content": "Authentication verifies the identity of a user or system. Applications commonly authenticate users through passwords, credentials, tokens, or other identity verification methods."
+  },
+  {
+    "id": 16,
+    "title": "JWT Authentication",
+    "content": "JSON Web Tokens are signed tokens that carry claims between parties. JWT authentication commonly uses tokens to identify authenticated users when accessing protected APIs."
+  },
+  {
+    "id": 17,
+    "title": "Authorization",
+    "content": "Authorization determines which resources or actions an authenticated user is permitted to access. Role-based access control can assign permissions according to user roles."
+  },
+  {
+    "id": 18,
+    "title": "Password Hashing",
+    "content": "Password hashing transforms passwords into one-way cryptographic hashes. Algorithms such as bcrypt help protect stored passwords against exposure."
+  },
+  {
+    "id": 19,
+    "title": "Caching",
+    "content": "Caching stores frequently accessed data in a temporary location so it can be retrieved more quickly. It reduces repeated requests to databases or other slower resources."
+  },
+  {
+    "id": 20,
+    "title": "Load Balancing",
+    "content": "Load balancing distributes incoming requests across multiple servers. It helps applications manage traffic, improve availability, and avoid overloading a single server."
+  },
+  {
+    "id": 21,
+    "title": "Unit Testing",
+    "content": "Unit testing verifies the behavior of individual functions, methods, or components independently. It helps developers detect defects in small pieces of software."
+  },
+  {
+    "id": 22,
+    "title": "Integration Testing",
+    "content": "Integration testing verifies that multiple software components interact correctly. It can identify problems involving APIs, databases, services, and component boundaries."
+  },
+  {
+    "id": 23,
+    "title": "Debugging",
+    "content": "Debugging is the process of identifying, analyzing, and correcting errors in software. Developers inspect program behavior and use debugging tools to locate defects."
+  },
+  {
+    "id": 24,
+    "title": "Git Branching",
+    "content": "Git branches allow developers to work on features, fixes, or experiments independently without directly changing the main branch."
+  },
+  {
+    "id": 25,
+    "title": "Git Merge Conflicts",
+    "content": "Git merge conflicts occur when Git cannot automatically reconcile changes made to overlapping parts of files. Developers must inspect and resolve the conflicting changes."
+  },
+  {
+    "id": 26,
+    "title": "React Components",
+    "content": "React components are reusable units of user interface functionality. Components can contain markup, logic, properties, and state."
+  },
+  {
+    "id": 27,
+    "title": "React State",
+    "content": "React state stores data that can change over time and affect component rendering. State updates trigger React to render the interface again."
+  },
+  {
+    "id": 28,
+    "title": "React Routing",
+    "content": "React routing allows a web application to navigate between different views or pages without requiring a full page reload for every navigation."
+  },
+  {
+    "id": 29,
+    "title": "Lazy Loading",
+    "content": "Lazy loading delays the loading of resources until they are needed. It can reduce initial application loading time and unnecessary resource usage."
+  },
+  {
+    "id": 30,
+    "title": "Docker Containers",
+    "content": "Docker containers package applications and their dependencies into isolated environments. Containers help software run consistently across different systems."
+  },
+  {
+    "id": 31,
+    "title": "Big O Complexity",
+    "content": "Big O notation describes how the computational cost of an algorithm grows as the input size increases. It is used to analyze time and space complexity."
+  },
+  {
+    "id": 32,
+    "title": "Binary Search",
+    "content": "Binary search finds a target element in a sorted collection by repeatedly dividing the search interval into smaller halves."
+  },
+  {
+    "id": 33,
+    "title": "Hash Tables",
+    "content": "Hash tables use hash functions to map keys to locations for efficient data storage and lookup. Collisions occur when different keys map to the same location."
+  },
+  {
+    "id": 34,
+    "title": "Recursion",
+    "content": "Recursion is a programming technique in which a function calls itself to solve smaller versions of a problem until a base case is reached."
+  },
+  {
+    "id": 35,
+    "title": "Concurrency",
+    "content": "Concurrency allows a program to manage multiple tasks whose execution can overlap. It can improve responsiveness when tasks spend time waiting for operations."
+  },
+  {
+    "id": 36,
+    "title": "Parallelism",
+    "content": "Parallelism involves executing multiple computations simultaneously, often using multiple processor cores to perform work at the same time."
+  },
+  {
+    "id": 37,
+    "title": "SQL Query Optimization",
+    "content": "SQL query optimization improves the efficiency of database queries by reducing unnecessary operations, choosing effective execution plans, and using indexes appropriately."
+  },
+  {
+    "id": 38,
+    "title": "API Rate Limiting",
+    "content": "Rate limiting restricts the number of requests a client can make within a defined period. It helps protect services from excessive traffic and abuse."
+  },
+  {
+    "id": 39,
+    "title": "Memory Management",
+    "content": "Memory management controls how applications allocate, use, and release memory. Efficient memory usage can prevent excessive resource consumption and memory leaks."
+  },
+  {
+    "id": 40,
+    "title": "HTTPS and TLS",
+    "content": "HTTPS uses TLS to encrypt communication between clients and servers. It helps protect transmitted data from interception and provides authentication of the server."
+  }
+]
